@@ -1,0 +1,295 @@
+<!DOCTYPE html> 
+<html lang="id"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1"> 
+    <title>Nominasi Game of The Year</title> 
+ 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+rel="stylesheet">
+
+<style>
+.hero-section {
+    background-image: url("The-Game-Awards-2025-kazananlari-1024x576.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 55vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.judul {
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #ffffff;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.tombol-vote {
+    border: 2px solid #c9a24d;
+    color: #c9a24d;
+    padding: 12px 28px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.tombol-vote:hover {
+    background-color: #c9a24d;
+    color: #000;
+}
+
+.game-title {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.studio-name {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #6c757d;
+    margin-bottom: 0;
+}
+
+.game-section {
+    background: radial-gradient(circle at top, #1c2e4a, #050b16);
+}
+
+.game-section .card {
+    background-color: #0b1424;
+    color: #fff;
+}
+
+.game-section .studio-name {
+    color: #9bb0d3;
+}
+
+.card-img-top {
+    height: 420px;
+    object-fit: cover;
+}
+
+.card-body {
+    min-height: 90px;
+}
+
+.game-section a {
+    cursor: pointer;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+
+.footer {
+    background-color: #050b16;
+    color: #cfcfcf;
+    border-top: 1px solid rgba(201,162,77,0.3);
+}
+
+.footer .highlight {
+    color: #c9a24d;
+    font-weight: 600;
+}
+
+
+</style>
+
+</head> 
+<body> 
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+    <div class="container-fluid">
+        <a class="navbar-brand fw-bold text-uppercase" href="#">
+            Game of The Year 2025
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about-goty.html">Tentang</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact-goty.html">Kontak</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="hero-section text-white text-center p-5">
+    <div class="container">
+        <h1 class="judul">SELAMAT DATANG</h1>
+<p class="subtitle">NOMINASI GAME OF THE YEAR</p>
+<a href="#" class="btn btn-outline-light tombol-vote">
+    VOTE PILIHANMU SEKARANG
+</a>
+<p id="countdown" class="mt-4 fw-semibold"></p>
+
+    </div>
+</section>
+    
+    <section class="game-section py-5">
+    <div class="container">
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <a href="clair-obscur.html" class="text-decoration-none">
+            <div class="card border-0 shadow h-100 text-center">
+                <img src="Clair_Obscur,_Expedition_33_Cover_1.webp.png" class="card-img-top" alt="Clair Obscur"> 
+               <div class="card-body text-center py-2">
+                    <h6 class="card-title">Clair Obscur: Expedition 33</h6>
+                    <hr class="w-25 mx-auto my-2">
+                    <p class="studio-name">Sandfall Interactive</p>
+                </div>
+            </div>
+            </a>
+        </div>
+
+        <div class="col-md-4">
+            <a href="hollow-knight.html" class="text-decoration-none">
+            <div class="card border-0 shadow h-100 text-center">
+                <img src="Silksong_cover.webp" class="card-img-top" alt="Silksong">
+                <div class="card-body text-center py-2">
+                    <h6 class="card-title">Hollow Knight: Silksong</h6>
+                    <hr class="w-25 mx-auto my-2">
+                    <p class="studio-name">Team Cherry</p>
+                </div>
+            </div>
+            </a>
+        </div>
+
+         <div class="col-md-4">
+            <a href="death-stranding.html" class="text-decoration-none">
+            <div class="card border-0 shadow h-100 text-center">
+                <img src="Death_Stranding_2_Icon.jpg" class="card-img-top" alt="Death Stranding">
+                    <div class="card-body text-center py-2">
+                    <h6 class="card-title">Death Stranding 2: On The Beach</h6>
+                    <hr class="w-25 mx-auto my-2">
+                    <p class="studio-name">Kojima Productions</p>
+                </div>
+            </div>
+            </a>
+        </div>
+
+
+        <div class="col-md-4">
+            <a href="kingdom-come.html" class="text-decoration-none">
+            <div class="card border-0 shadow h-100 text-center">
+                <img src="Kingdom_Come_Deliverance_II.jpg" class="card-img-top" alt="Death Stranding">
+                    <div class="card-body text-center py-2">
+                    <h6 class="card-title">Kingdom Come: Deliverance II</h6>
+                    <hr class="w-25 mx-auto my-2">
+                    <p class="studio-name">Warhorse Studio</p>
+                </div>
+            </div>
+            </a>
+        </div>
+
+         <div class="col-md-4">
+             <a href="donkey-kong.html" class="text-decoration-none">
+            <div class="card border-0 shadow h-100 text-center">
+                <img src="Donkey_Kong_Bananza_updated_box_art.png" class="card-img-top" alt="Death Stranding">
+                    <div class="card-body text-center py-2">
+                    <h6 class="card-title">Donkey Kong Bonanza</h6>
+                    <hr class="w-25 mx-auto my-2">
+                    <p class="studio-name">Nintendo EPD</p>
+                </div>
+            </div>
+             </a>
+        </div>
+
+         <div class="col-md-4">
+            <a href="hades.html" class="text-decoration-none">
+            <div class="card border-0 shadow h-100 text-center">
+                <img src="Hades_2_cover_art.jpeg" class="card-img-top" alt="Death Stranding">
+                    <div class="card-body text-center py-2">
+                    <h6 class="card-title">Hades II</h6>
+                    <hr class="w-25 mx-auto my-2">
+                    <p class="studio-name">Supergiant Game</p>
+                </div>
+            </div>
+            </a>
+        </div>
+    </div>
+</div>
+        <script>
+    const waktuAkhir = new Date("January 5, 2026 23:59:59").getTime();
+
+    const countdownEl = document.getElementById("countdown");
+    const tombolVote = document.querySelector(".tombol-vote");
+
+    const timer = setInterval(function () {
+        const sekarang = new Date().getTime();
+        const selisih = waktuAkhir - sekarang;
+
+        if (selisih <= 0) {
+            clearInterval(timer);
+            countdownEl.innerHTML = "⛔ VOTING TELAH BERAKHIR";
+            countdownEl.style.color = "#ff4d4d";
+
+            tombolVote.classList.add("disabled");
+            tombolVote.innerText = "VOTING DITUTUP";
+            tombolVote.style.pointerEvents = "none";
+            return;
+        }
+
+        const hari = Math.floor(selisih / (1000 * 60 * 60 * 24));
+        const jam = Math.floor((selisih % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const menit = Math.floor((selisih % (1000 * 60 * 60)) / (1000 * 60));
+        const detik = Math.floor((selisih % (1000 * 60)) / 1000);
+
+        countdownEl.innerHTML =
+            `⏳ Voting berakhir dalam: 
+            <span style="color:#c9a24d">
+                ${hari} Hari ${jam} Jam ${menit} Menit ${detik} Detik
+            </span>`;
+    }, 1000);
+</script>
+
+<footer class="footer text-center mt-5">
+    <div class="container py-4">
+        <p class="mb-1 fw-semibold">
+            © 2025 Game of The Year
+        </p>
+        <p class="mb-0 small">
+            Nama Mahasiswa : <span class="highlight">PANJI HASAN</span> |
+            NIM : <span class="highlight">251011701109</span> |
+            Kelas : <span class="highlight">01SIFP013</span>
+        </p>
+    </div>
+</footer>
